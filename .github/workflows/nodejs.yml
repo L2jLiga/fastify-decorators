@@ -1,3 +1,4 @@
+---
 name: Node.js CI
 
 on:
@@ -11,6 +12,9 @@ on:
     paths-ignore:
       - 'docs/*'
       - '*.md'
+
+env:
+  HUSKY: 0
 
 jobs:
   Build-Modern:
