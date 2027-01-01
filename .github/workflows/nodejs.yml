@@ -79,7 +79,7 @@ jobs:
       - name: Check licenses
         run: yarn license-checker
       - name: Lint project
-        run: yarn lint -f @microsoft/eslint-formatter-sarif -o eslint.sarif
+        run: yarn lint -f ./node_modules/eslint-sarif-next/dist/index.js -o eslint.sarif
       - name: Upload linter SARIF file
         if: always()
         uses: github/codeql-action/upload-sarif@v3
